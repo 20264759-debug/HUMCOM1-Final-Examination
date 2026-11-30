@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="ClassTrack helps teachers record and review student attendance quickly.">
-<title>Student Attendance Checker</title>
+<meta name="description" content="StudentAttendanceChecker teachers record and review student attendance quickly.">
+<title> Student Attendance Checker</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
@@ -263,20 +263,28 @@ footer a{color:#fff;margin-right:18px}
 <section id="gallery" aria-labelledby="galTitle">
   <div class="sec-head">
     <h2 id="galTitle">Gallery</h2>
-    <p>Screenshots of ClassTrack in use. Click a picture to see it full size.</p>
+    <p>Screenshots of StudentAttendanceChecker in use. Click a picture to see it full size.</p>
   </div>
   <div class="gallery">
     <figure class="shot">
-      <a href="gallery-dashboard.png" target="_blank" rel="noopener"><img src="gallery-dashboard.png" alt="ClassTrack attendance dashboard showing totals for present, absent, late, excused and unmarked students" loading="lazy"></a>
+      <a href="gallery-1-dashboard.png" target="_blank" rel="noopener"><img src="gallery-1-dashboard.png" alt="Attendance dashboard showing totals for present, absent, late, excused and unmarked students" loading="lazy"></a>
       <figcaption>Attendance dashboard: live totals for the whole class</figcaption>
     </figure>
     <figure class="shot">
-      <a href="gallery-attendance.png" target="_blank" rel="noopener"><img src="gallery-attendance.png" alt="Add a student form next to the student attendance list with Present, Late, Absent and Excuse buttons" loading="lazy"></a>
-      <figcaption>Add a student and mark attendance</figcaption>
+      <a href="gallery-2-add-student.png" target="_blank" rel="noopener"><img src="gallery-2-add-student.png" alt="Add a student form filled in with a full name and student ID next to the attendance list" loading="lazy"></a>
+      <figcaption>Add a student with a full name and student ID</figcaption>
     </figure>
     <figure class="shot">
-      <a href="gallery-download.png" target="_blank" rel="noopener"><img src="gallery-download.png" alt="Downloaded student list opened in Microsoft Word showing student IDs, names and today's status" loading="lazy"></a>
+      <a href="gallery-3-search-name.png" target="_blank" rel="noopener"><img src="gallery-3-search-name.png" alt="Searching the student list by name, with an error message shown under the empty full name field" loading="lazy"></a>
+      <figcaption>Search by name, with error messages that appear right away</figcaption>
+    </figure>
+    <figure class="shot">
+      <a href="gallery-4-download.png" target="_blank" rel="noopener"><img src="gallery-4-download.png" alt="Downloaded student list opened in Microsoft Word showing student IDs, names and today's status" loading="lazy"></a>
       <figcaption>Download the student list as a Word file</figcaption>
+    </figure>
+    <figure class="shot">
+      <a href="gallery-5-search-id.png" target="_blank" rel="noopener"><img src="gallery-5-search-id.png" alt="Searching the student list by student ID number and the matching student shown with attendance buttons" loading="lazy"></a>
+      <figcaption>Search by student ID</figcaption>
     </figure>
   </div>
 </section>
@@ -317,7 +325,7 @@ footer a{color:#fff;margin-right:18px}
 
 <footer>
   <div class="foot">
-    <p>&copy; 2026 ClassTrack | Student Attendance Checker</p>
+    <p>&copy;  Student Attendance Checker</p>
     <p><a href="#home">Home</a><a href="#attendance">Attendance</a><a href="#about">About</a><a href="#contact">Contact</a></p>
   </div>
 </footer>
@@ -535,10 +543,10 @@ $("contactForm").addEventListener("submit", e => {
   window.location.href = "mailto:20264759@s.ubaguio.edu?subject=" + encodeURIComponent("ClassTrack Message") +
     "&body=" + encodeURIComponent("Name: " + n.value.trim() + "\nEmail: " + em.value.trim() + "\nMessage: " + m.value.trim());
   const box = $("contactSuccess");
-  box.textContent = "Thank you, " + n.value.trim().split(/\s+/)[0] + "! Your was sent! ";
+  box.textContent = "Thank you, " + n.value.trim().split(/\s+/)[0] + "! Your message was sent!";
   box.hidden = false;
   box.focus();
-  toast("Your was sent!", "");
+  toast("Message sent!", "ok");
   e.target.reset();
   [n, em, m].forEach(i => { i.classList.remove("valid"); i.removeAttribute("aria-invalid"); });
 });
